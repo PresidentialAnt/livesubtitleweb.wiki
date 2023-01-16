@@ -1,4 +1,5 @@
 Getting mongoose server connection errors?
+
 make sure you've:
 * configured your .env file to properly contain your URI
 * white-listed your IP on the mongo atlas platform
@@ -12,5 +13,10 @@ ldconfig
 ```
 
 Issue with .env file?
+
+
 Sometimes dotenv package doesn't properly install.
-To rectify this just move to `livesubtitleweb\livesubtitles_fullstack-MERN\LiveSubtitleServer` in terminal and `npm i dotenv` 
+To rectify this: 
+```
+:~/livesubtitleweb/livesubtitles_fullstack-MERN/LiveSubtitleServer$  npm i dotenv 
+``` 
